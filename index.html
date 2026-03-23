@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            color: black;
+        }
+    </style>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+    
+    <py-script src="main.py"></py-script>
+    <input type="text" id="dog_name" placeholder="Dog Name">
+    <input type="text" id="breed" placeholder="Breed">
+    <input type="number", id="age" placeholder="Age">
+    <input type="name" id="owner" placeholder="Owner Name">
+
+    <button py-click="create_dogclass">Create</button>
+
+    <div id="output"></div>
+
+</body>
+</html>
